@@ -1,0 +1,429 @@
+/* ===================================
+   TWINS TOWING LLC - Enhanced Animations
+   Archivo CSS adicional para animaciones avanzadas
+   =================================== */
+
+/* Variables adicionales para animaciones */
+:root {
+  --animation-duration-fast: 0.3s;
+  --animation-duration-normal: 0.6s;
+  --animation-duration-slow: 1.2s;
+  --bounce-easing: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --smooth-easing: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ===================================
+   ANIMACIONES DE ENTRADA AVANZADAS
+   =================================== */
+
+/* Animación de deslizamiento desde diferentes direcciones */
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-100px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Animación de rotación con zoom */
+@keyframes rotateZoomIn {
+  0% {
+    opacity: 0;
+    transform: rotate(-180deg) scale(0);
+  }
+  50% {
+    opacity: 0.5;
+    transform: rotate(-90deg) scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+/* Animación de flip 3D */
+@keyframes flipInX {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateX(90deg);
+  }
+  40% {
+    transform: perspective(400px) rotateX(-20deg);
+  }
+  60% {
+    transform: perspective(400px) rotateX(10deg);
+  }
+  80% {
+    transform: perspective(400px) rotateX(-5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateX(0deg);
+  }
+}
+
+@keyframes flipInY {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateY(90deg);
+  }
+  40% {
+    transform: perspective(400px) rotateY(-20deg);
+  }
+  60% {
+    transform: perspective(400px) rotateY(10deg);
+  }
+  80% {
+    transform: perspective(400px) rotateY(-5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateY(0deg);
+  }
+}
+
+/* ===================================
+   ANIMACIONES DE TEXTO AVANZADAS
+   =================================== */
+
+/* Efecto de escritura de máquina */
+@keyframes typewriter {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes blinkCursor {
+  0%,
+  50% {
+    border-color: transparent;
+  }
+  51%,
+  100% {
+    border-color: var(--secondary-orange);
+  }
+}
+
+/* Animación de texto que se desvanece letra por letra */
+@keyframes fadeInLetters {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) rotateX(90deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotateX(0deg);
+  }
+}
+
+/* ===================================
+   EFECTOS DE HOVER AVANZADOS
+   =================================== */
+
+/* Efecto de ondas en botones */
+.btn-wave {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-wave::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn-wave:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+/* Efecto de brillo en tarjetas */
+.card-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-shine::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transform: rotate(45deg) translateX(-100%);
+  transition: transform 0.8s;
+}
+
+.card-shine:hover::before {
+  transform: rotate(45deg) translateX(100%);
+}
+
+/* Efecto de elevación suave */
+.hover-lift {
+  transition: all var(--animation-duration-normal) var(--smooth-easing);
+}
+
+.hover-lift:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===================================
+   ANIMACIONES DE CARGA Y PROGRESO
+   =================================== */
+
+/* Barra de progreso animada */
+@keyframes progressBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* Spinner personalizado */
+@keyframes customSpin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.1);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+/* Pulso con múltiples ondas */
+@keyframes multiPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 140, 0, 0.7), 0 0 0 0 rgba(0, 86, 179, 0.7);
+  }
+  40% {
+    box-shadow: 0 0 0 20px rgba(255, 140, 0, 0), 0 0 0 0 rgba(0, 86, 179, 0.7);
+  }
+  80% {
+    box-shadow: 0 0 0 20px rgba(255, 140, 0, 0), 0 0 0 30px rgba(0, 86, 179, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 140, 0, 0), 0 0 0 30px rgba(0, 86, 179, 0);
+  }
+}
+
+/* ===================================
+   ANIMACIONES DE PARTÍCULAS
+   =================================== */
+
+/* Partículas flotantes */
+@keyframes floatingParticles {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-30px) rotate(120deg);
+  }
+  66% {
+    transform: translateY(15px) rotate(240deg);
+  }
+}
+
+/* Efecto de estrellas parpadeantes */
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===================================
+   CLASES UTILITARIAS PARA ANIMACIONES
+   =================================== */
+
+/* Clases para aplicar animaciones */
+.animate-slide-left {
+  animation: slideInLeft var(--animation-duration-normal) var(--bounce-easing);
+}
+
+.animate-slide-right {
+  animation: slideInRight var(--animation-duration-normal) var(--bounce-easing);
+}
+
+.animate-slide-up {
+  animation: slideInUp var(--animation-duration-normal) var(--bounce-easing);
+}
+
+.animate-slide-down {
+  animation: slideInDown var(--animation-duration-normal) var(--bounce-easing);
+}
+
+.animate-rotate-zoom {
+  animation: rotateZoomIn var(--animation-duration-slow) var(--bounce-easing);
+}
+
+.animate-flip-x {
+  animation: flipInX var(--animation-duration-slow) var(--bounce-easing);
+}
+
+.animate-flip-y {
+  animation: flipInY var(--animation-duration-slow) var(--bounce-easing);
+}
+
+.animate-typewriter {
+  overflow: hidden;
+  border-right: 2px solid var(--secondary-orange);
+  white-space: nowrap;
+  animation: typewriter 3s steps(40, end), blinkCursor 0.75s step-end infinite;
+}
+
+.animate-fade-letters span {
+  display: inline-block;
+  animation: fadeInLetters 0.8s var(--bounce-easing);
+}
+
+.animate-fade-letters span:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.animate-fade-letters span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.animate-fade-letters span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.animate-fade-letters span:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.animate-fade-letters span:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.animate-fade-letters span:nth-child(6) {
+  animation-delay: 0.6s;
+}
+.animate-fade-letters span:nth-child(7) {
+  animation-delay: 0.7s;
+}
+.animate-fade-letters span:nth-child(8) {
+  animation-delay: 0.8s;
+}
+
+.animate-multi-pulse {
+  animation: multiPulse 2s infinite;
+}
+
+.animate-floating-particles {
+  animation: floatingParticles 6s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+/* Delays para animaciones escalonadas */
+.delay-100 {
+  animation-delay: 0.1s;
+}
+.delay-200 {
+  animation-delay: 0.2s;
+}
+.delay-300 {
+  animation-delay: 0.3s;
+}
+.delay-400 {
+  animation-delay: 0.4s;
+}
+.delay-500 {
+  animation-delay: 0.5s;
+}
+.delay-600 {
+  animation-delay: 0.6s;
+}
+.delay-700 {
+  animation-delay: 0.7s;
+}
+.delay-800 {
+  animation-delay: 0.8s;
+}
+
+/* ===================================
+   ANIMACIONES RESPONSIVAS
+   =================================== */
+
+/* Reducir animaciones en dispositivos móviles para mejor rendimiento */
+@media (max-width: 768px) {
+  .animate-slide-left,
+  .animate-slide-right,
+  .animate-slide-up,
+  .animate-slide-down {
+    animation-duration: 0.4s;
+  }
+
+  .animate-rotate-zoom,
+  .animate-flip-x,
+  .animate-flip-y {
+    animation-duration: 0.6s;
+  }
+}
+
+/* Respetar preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

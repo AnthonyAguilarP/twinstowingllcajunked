@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo integrar las animaciones mejoradas</title>
+</head>
+<body>
+     
+    INSTRUCCIONES PARA INTEGRAR LAS ANIMACIONES MEJORADAS
+    ====================================================
+    
+    1. Agrega estos archivos a tu proyecto:
+       - enhanced-animations.css
+       - enhanced-animations.js
+    
+    2. Incluye los archivos en tu HTML DESPUÉS de tus archivos existentes:
+    
+    
+     Tus archivos existentes 
+    <link rel="stylesheet" href="styles.css">
+    
+     NUEVO: Archivo de animaciones mejoradas 
+    <link rel="stylesheet" href="enhanced-animations.css">
+    
+     Al final del body, después de script.js 
+    <script src="script.js"></script>
+    
+     NUEVO: Archivo de animaciones mejoradas 
+    <script src="enhanced-animations.js"></script>
+    
+     
+    3. CLASES ADICIONALES QUE PUEDES USAR:
+    
+    Para animaciones de entrada:
+    - animate-slide-left
+    - animate-slide-right  
+    - animate-slide-up
+    - animate-slide-down
+    - animate-rotate-zoom
+    - animate-flip-x
+    - animate-flip-y
+    
+    Para efectos de hover:
+    - btn-wave (en botones)
+    - card-shine (en tarjetas)
+    - hover-lift (efecto de elevación)
+    
+    Para animaciones de texto:
+    - animate-typewriter
+    - animate-fade-letters
+    
+    Para efectos especiales:
+    - animate-multi-pulse
+    - animate-floating-particles
+    - animate-twinkle
+    - animate-on-scroll (se anima al hacer scroll)
+    
+    4. EJEMPLOS DE USO:
+    
+    
+     Ejemplo 1: Botón con efecto de onda 
+    <button class="btn btn-primary btn-wave">
+        Botón con efecto de onda
+    </button>
+    
+     Ejemplo 2: Tarjeta con brillo 
+    <div class="service-card card-shine hover-lift">
+        <h3>Servicio con efectos mejorados</h3>
+    </div>
+    
+     Ejemplo 3: Texto con efecto de máquina de escribir 
+    <h1 class="animate-typewriter">
+        TWINS TOWING LLC
+    </h1>
+    
+     Ejemplo 4: Elementos que se animan al hacer scroll 
+    <div class="animate-on-scroll">
+        <p>Este contenido se animará cuando aparezca en pantalla</p>
+    </div>
+    
+     Ejemplo 5: Texto con animación de letras 
+    <h2 class="animate-fade-letters">
+        <span>S</span><span>e</span><span>r</span><span>v</span><span>i</span><span>c</span><span>i</span><span>o</span>
+        <span> </span>
+        <span>2</span><span>4</span><span>/</span><span>7</span>
+    </h2>
+    
+     
+    5. PERSONALIZACIÓN:
+    
+    Puedes modificar las variables CSS en enhanced-animations.css:
+    - --animation-duration-fast: 0.3s
+    - --animation-duration-normal: 0.6s  
+    - --animation-duration-slow: 1.2s
+    
+    También puedes ajustar los colores y efectos según tu diseño.
+    
+    6. RENDIMIENTO:
+    
+    Las animaciones están optimizadas para dispositivos móviles y 
+    respetan las preferencias de movimiento reducido del usuario.
+    
+    
+</body>
+</html>
